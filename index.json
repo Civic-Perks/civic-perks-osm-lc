@@ -2,12 +2,12 @@
  "schema": "civic-perks.osm-places/country/2/index",
  "country": {
   "iso": "LC",
-  "name": "LC"
+  "name": "Saint Lucia"
  },
  "at": "2026-12-09T21:10:50Z",
  "source": "OpenStreetMap, Geofabrik extract",
  "license": "ODbL-1.0",
- "attribution": "\u00a9 OpenStreetMap contributors",
+ "attribution": "© OpenStreetMap contributors",
  "count": 5475,
  "parts": [
   {
